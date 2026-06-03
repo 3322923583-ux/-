@@ -1,0 +1,29 @@
+# CCS Build output
+Debug/
+Release/
+
+# IDE settings (user-specific)
+.settings/
+.vscode/
+.clangd
+
+# System files
+Thumbs.db
+Desktop.ini
+
+# CCS target config (user-specific paths)
+targetConfigs/
+
+# Compiled objects
+*.o
+*.obj
+*.out
+*.map
+*.hex
+*.bin
+
+# Linker files (generated)
+*_linkInfo.xml
+
+# SysConfig backup
+*.syscfg.bak
